@@ -1,0 +1,8 @@
+numpy>=1.26
+pandas>=2.0
+statsmodels>=0.14
+scipy>=1.10
+numba>=0.57
+matplotlib>=3.7
+seaborn>=0.12
+pytest>=7.0
